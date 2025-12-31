@@ -1,0 +1,45 @@
+PROJECT: Alive Solar System Simulation
+TYPE:    Static Web Application (HTML5 / CSS3 / Vanilla JS)
+
+[SOFTWARE REQUIREMENTS]
+
+Web Browser (Any modern version):
+
+Google Chrome (Recommended for best V8 JS performance)
+
+Mozilla Firefox
+
+Microsoft Edge
+
+Apple Safari
+
+Note: The browser must support HTML5 Canvas API and ES6 JavaScript.
+
+Internet Explorer is NOT supported.
+
+[EXTERNAL LIBRARIES]
+
+None.
+
+This project uses "Vanilla" JavaScript.
+
+No Three.js, p5.js, or jQuery is required.
+
+No CSS frameworks (Bootstrap/Tailwind) are required.
+
+[HARDWARE RECOMMENDATIONS]
+
+GPU: Dedicated or Integrated Graphics recommended (Intel Iris, NVIDIA, AMD).
+The simulation uses the GPU for Canvas 2D rendering.
+
+CPU: Any modern multi-core processor.
+
+RAM: minimal (< 100MB used).
+
+[HOW TO RUN]
+
+Save the code as an .html file (e.g., "solar_system.html").
+
+Double-click the file to open it in your default web browser.
+
+No local server (localhost) is required, though it will work on one.
